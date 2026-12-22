@@ -5,7 +5,7 @@
   "version": "0.0.1",
   "repository": "https://github.com/dahal/Notable",
   "dependencies": {
-    "koa": "0.12.2",
+    "koa": "3.3.1",
     "koa-route": "2.1.0",
     "swig": "1.4.2",
     "co-views": "0.2.0",
